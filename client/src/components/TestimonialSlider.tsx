@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { ChevronLeft, ChevronRight, Star } from "lucide-react";
+import { ChevronLeft, ChevronRight, Star, Quote } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const testimonials = [
@@ -9,6 +9,8 @@ const testimonials = [
     location: "Tirupathi, Andhra Pradesh",
     rating: 5,
     text: "RRV Invisible Grills provided exceptional service for our 3-story house in Tirupathi. The invisible grills are perfect for our balcony overlooking the temple view. Our children are now safe, and we can enjoy the beautiful scenery without any obstruction. Highly recommended!",
+    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
+    service: "Balcony Installation"
   },
   {
     id: 2,
@@ -16,6 +18,8 @@ const testimonials = [
     location: "Chandragiri, Andhra Pradesh",
     rating: 5,
     text: "Outstanding quality and professional installation! We installed invisible grills for all our windows and balconies. The team from RRV was very knowledgeable and completed the work on time. The grills are truly invisible and blend perfectly with our home's architecture.",
+    avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b977?w=150&h=150&fit=crop&crop=face",
+    service: "Complete Home Solution"
   },
   {
     id: 3,
@@ -23,6 +27,8 @@ const testimonials = [
     location: "Renigunta, Andhra Pradesh",
     rating: 5,
     text: "Best investment for child safety! We have a 2-year-old and were worried about balcony safety. RRV's invisible grills gave us complete peace of mind. The quality is excellent, and you can't even tell they're there. The view from our apartment remains crystal clear.",
+    avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face",
+    service: "Child Safety Solution"
   },
   {
     id: 4,
@@ -30,6 +36,8 @@ const testimonials = [
     location: "Tirupathi, Andhra Pradesh",
     rating: 5,
     text: "Excellent service from start to finish. The invisible grills for our staircase and balcony are of premium quality. Even after 2 years, they look brand new with minimal maintenance. The team was professional and the pricing was very reasonable for the quality provided.",
+    avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
+    service: "Premium Package"
   },
 ];
 
@@ -42,7 +50,7 @@ export function TestimonialSlider() {
 
     const interval = setInterval(() => {
       setCurrentIndex((prev) => (prev + 1) % testimonials.length);
-    }, 6000);
+    }, 7000);
 
     return () => clearInterval(interval);
   }, [isAutoPlay]);
@@ -65,25 +73,57 @@ export function TestimonialSlider() {
   const currentTestimonial = testimonials[currentIndex];
 
   return (
-    <div className="max-w-4xl mx-auto">
+    <div className="max-w-6xl mx-auto">
       <div className="relative" data-testid="testimonial-slider">
-        <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12 text-center fade-in">
-          <div className="text-6xl text-brand-gold mb-6">"</div>
-          <p className="text-xl text-gray-700 mb-8 italic">
-            {currentTestimonial.text}
-          </p>
-          
-          <div className="flex justify-center items-center space-x-2 mb-4">
-            {[...Array(currentTestimonial.rating)].map((_, i) => (
-              <Star key={i} className="w-5 h-5 text-yellow-400 fill-current" />
-            ))}
-          </div>
-          
-          <div className="font-semibold text-brand-blue" data-testid={`text-testimonial-name-${currentIndex}`}>
-            {currentTestimonial.name}
-          </div>
-          <div className="text-gray-500 text-sm" data-testid={`text-testimonial-location-${currentIndex}`}>
-            {currentTestimonial.location}
+        {/* Main Testimonial Card */}
+        <div className="bg-white rounded-3xl shadow-2xl overflow-hidden">
+          <div className="bg-gradient-to-br from-brand-blue to-blue-700 p-2">
+            <div className="bg-white rounded-2xl p-8 md:p-12">
+              {/* Quote Icon */}
+              <div className="flex justify-center mb-8">
+                <div className="bg-brand-gold/10 p-4 rounded-full">
+                  <Quote className="w-8 h-8 text-brand-gold" />
+                </div>
+              </div>
+              
+              {/* Testimonial Text */}
+              <blockquote className="text-xl md:text-2xl text-gray-700 mb-8 text-center leading-relaxed font-medium">
+                "{currentTestimonial.text}"
+              </blockquote>
+              
+              {/* Rating */}
+              <div className="flex justify-center items-center space-x-1 mb-8">
+                {[...Array(currentTestimonial.rating)].map((_, i) => (
+                  <Star key={i} className="w-6 h-6 text-yellow-400 fill-current" />
+                ))}
+              </div>
+              
+              {/* Customer Info */}
+              <div className="flex items-center justify-center space-x-6">
+                <div className="flex-shrink-0">
+                  <img
+                    src={currentTestimonial.avatar}
+                    alt={currentTestimonial.name}
+                    className="w-20 h-20 rounded-full object-cover border-4 border-brand-gold/20 shadow-lg"
+                    onError={(e) => {
+                      const target = e.target as HTMLImageElement;
+                      target.src = 'https://via.placeholder.com/150x150/f3f4f6/9ca3af?text=User';
+                    }}
+                  />
+                </div>
+                <div className="text-center">
+                  <div className="font-bold text-xl text-brand-blue" data-testid={`text-testimonial-name-${currentIndex}`}>
+                    {currentTestimonial.name}
+                  </div>
+                  <div className="text-gray-600 text-sm mb-1" data-testid={`text-testimonial-location-${currentIndex}`}>
+                    {currentTestimonial.location}
+                  </div>
+                  <div className="text-brand-gold text-sm font-semibold">
+                    {currentTestimonial.service}
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -91,36 +131,55 @@ export function TestimonialSlider() {
         <Button
           variant="outline"
           size="icon"
-          className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white shadow-lg rounded-full hover:bg-gray-50"
+          className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/95 backdrop-blur-sm shadow-xl rounded-full hover:bg-white hover:shadow-2xl transition-all duration-300 border-2 border-white/50"
           onClick={goToPrevious}
           data-testid="button-testimonial-previous"
         >
-          <ChevronLeft className="w-6 h-6 text-gray-600" />
+          <ChevronLeft className="w-6 h-6 text-brand-blue" />
         </Button>
         
         <Button
           variant="outline"
           size="icon"
-          className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white shadow-lg rounded-full hover:bg-gray-50"
+          className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white/95 backdrop-blur-sm shadow-xl rounded-full hover:bg-white hover:shadow-2xl transition-all duration-300 border-2 border-white/50"
           onClick={goToNext}
           data-testid="button-testimonial-next"
         >
-          <ChevronRight className="w-6 h-6 text-gray-600" />
+          <ChevronRight className="w-6 h-6 text-brand-blue" />
         </Button>
       </div>
 
-      {/* Pagination Dots */}
-      <div className="flex justify-center space-x-2 mt-8">
-        {testimonials.map((_, index) => (
+      {/* Enhanced Pagination */}
+      <div className="flex justify-center space-x-4 mt-12">
+        {testimonials.map((testimonial, index) => (
           <button
             key={index}
             onClick={() => goToSlide(index)}
-            className={`w-3 h-3 rounded-full transition-colors cursor-pointer ${
-              currentIndex === index ? "bg-brand-blue" : "bg-gray-300 hover:bg-gray-400"
+            className={`group relative transition-all duration-300 ${
+              currentIndex === index ? "scale-110" : "hover:scale-105"
             }`}
             data-testid={`button-testimonial-dot-${index}`}
-          />
+          >
+            <div className={`w-4 h-4 rounded-full border-2 transition-all duration-300 ${
+              currentIndex === index 
+                ? "bg-brand-blue border-brand-blue shadow-lg" 
+                : "bg-white border-gray-300 hover:border-brand-blue group-hover:bg-brand-blue/10"
+            }`} />
+            
+            {/* Tooltip */}
+            <div className="absolute bottom-6 left-1/2 transform -translate-x-1/2 bg-gray-900 text-white text-xs py-1 px-3 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap pointer-events-none">
+              {testimonial.name}
+            </div>
+          </button>
         ))}
+      </div>
+      
+      {/* Progress Bar */}
+      <div className="mt-8 bg-gray-200 rounded-full h-1 overflow-hidden">
+        <div 
+          className="h-full bg-gradient-to-r from-brand-blue to-brand-gold transition-all duration-1000 ease-linear"
+          style={{ width: `${((currentIndex + 1) / testimonials.length) * 100}%` }}
+        />
       </div>
     </div>
   );

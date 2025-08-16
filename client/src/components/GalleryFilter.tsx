@@ -1,69 +1,48 @@
 import { useState } from "react";
-import { Search } from "lucide-react";
+import { Search, X } from "lucide-react";
 
 const galleryItems = [
   {
     id: 1,
     category: "balcony",
-    image: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
+    image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600&h=400&fit=crop&crop=center",
     alt: "Luxury apartment balcony with invisible grills",
     title: "Premium Apartment Balcony",
   },
   {
     id: 2,
     category: "window",
-    image: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
+    image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&h=400&fit=crop&crop=center",
     alt: "Modern residential windows with invisible protection",
     title: "Residential Window Safety",
   },
   {
     id: 3,
     category: "balcony",
-    image: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&h=400&fit=crop&crop=center",
     alt: "High-rise balcony with city view and invisible grills",
     title: "City View Balcony Protection",
   },
   {
     id: 4,
     category: "window",
-    image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
+    image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&h=400&fit=crop&crop=center",
     alt: "Villa windows with invisible grill installation",
     title: "Villa Window Installation",
   },
   {
     id: 5,
     category: "other",
-    image: "https://images.unsplash.com/photo-1484154218962-a197022b5858?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
+    image: "https://images.unsplash.com/photo-1600607687020-4e2a09cf159d?w=600&h=400&fit=crop&crop=center",
     alt: "Staircase safety net installation",
     title: "Staircase Safety System",
   },
   {
     id: 6,
     category: "balcony",
-    image: "https://images.unsplash.com/photo-1505142468610-359e7d316be0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
+    image: "https://images.unsplash.com/photo-1600607687220-4e2a09cf159d?w=600&h=400&fit=crop&crop=center",
     alt: "Penthouse terrace with invisible grills",
     title: "Penthouse Terrace Safety",
-  },
-  {
-    id: 7,
-    category: "window",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
-    alt: "Floor-to-ceiling windows with invisible protection",
-    title: "Modern Window Protection",
-  },
-  {
-    id: 8,
-    category: "other",
-    image: "https://images.unsplash.com/photo-1571079570759-8d8f1c4652c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
-    alt: "Swimming pool area safety installation",
-    title: "Pool Area Safety Solution",
-  },
-  {
-    id: 9,
-    category: "balcony",
-    image: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
-    alt: "Modern apartment balcony with garden view",
-    title: "Garden View Balcony",
   },
 ];
 
@@ -83,18 +62,18 @@ export function GalleryFilter() {
     : galleryItems.filter(item => item.category === activeCategory);
 
   return (
-    <div>
+    <div className="max-w-7xl mx-auto">
       {/* Filter Buttons */}
-      <div className="flex justify-center mb-12 fade-in">
-        <div className="bg-gray-100 rounded-full p-1 inline-flex">
+      <div className="flex justify-center mb-16">
+        <div className="bg-white rounded-2xl shadow-lg p-2 inline-flex border">
           {categories.map((category) => (
             <button
               key={category.id}
               onClick={() => setActiveCategory(category.id)}
-              className={`px-6 py-3 rounded-full font-semibold transition-colors ${
+              className={`px-8 py-4 rounded-xl font-semibold transition-all duration-300 ${
                 activeCategory === category.id
-                  ? "bg-brand-blue text-white"
-                  : "text-gray-600 hover:text-brand-blue"
+                  ? "bg-brand-blue text-white shadow-lg transform scale-105"
+                  : "text-gray-600 hover:text-brand-blue hover:bg-gray-50"
               }`}
               data-testid={`button-gallery-filter-${category.id}`}
             >
@@ -105,54 +84,77 @@ export function GalleryFilter() {
       </div>
 
       {/* Gallery Grid */}
-      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6" data-testid="gallery-grid">
-        {filteredItems.map((item, index) => (
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" data-testid="gallery-grid">
+        {filteredItems.map((item) => (
           <div
             key={item.id}
-            className="relative overflow-hidden rounded-xl shadow-lg hover-zoom cursor-pointer fade-in group"
+            className="group relative overflow-hidden rounded-2xl shadow-xl bg-white transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 cursor-pointer"
             onClick={() => setSelectedImage(item)}
             data-testid={`gallery-item-${item.id}`}
           >
-            <img
-              src={item.image}
-              alt={item.alt}
-              className="w-full h-64 object-cover"
-              loading={index > 5 ? "lazy" : "eager"}
-            />
-            <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all flex items-center justify-center">
-              <Search className="w-12 h-12 text-white opacity-0 group-hover:opacity-100 transition-opacity" />
+            <div className="aspect-[4/3] overflow-hidden">
+              <img
+                src={item.image}
+                alt={item.alt}
+                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                onError={(e) => {
+                  const target = e.target as HTMLImageElement;
+                  target.src = 'https://via.placeholder.com/600x400/f3f4f6/9ca3af?text=Gallery+Image';
+                }}
+              />
             </div>
-            <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
-              <h3 className="text-white font-semibold">{item.title}</h3>
+            
+            {/* Overlay */}
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+              <div className="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                <Search className="w-16 h-16 text-white/90 mx-auto mb-2" />
+                <p className="text-white/90 font-medium text-center">View Details</p>
+              </div>
+            </div>
+            
+            {/* Title */}
+            <div className="absolute bottom-0 left-0 right-0 p-6">
+              <div className="bg-white/95 backdrop-blur-sm rounded-xl p-4 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
+                <h3 className="font-bold text-gray-900 text-lg">{item.title}</h3>
+                <p className="text-gray-600 text-sm mt-1 capitalize">{item.category} Installation</p>
+              </div>
             </div>
           </div>
         ))}
       </div>
 
-      {/* Lightbox */}
+      {/* Enhanced Lightbox */}
       {selectedImage && (
         <div
-          className="fixed inset-0 bg-black bg-opacity-90 flex items-center justify-center z-50 p-4"
+          className="fixed inset-0 bg-black/95 backdrop-blur-sm flex items-center justify-center z-50 p-4"
           onClick={() => setSelectedImage(null)}
           data-testid="gallery-lightbox"
         >
-          <div className="relative max-w-4xl max-h-[90vh]">
+          <div className="relative max-w-5xl max-h-[90vh] bg-white rounded-2xl overflow-hidden shadow-2xl">
             <img
               src={selectedImage.image}
               alt={selectedImage.alt}
-              className="w-full h-full object-contain rounded-lg"
+              className="w-full h-full object-contain"
             />
+            
+            {/* Close Button */}
             <button
-              onClick={() => setSelectedImage(null)}
-              className="absolute top-4 right-4 bg-white bg-opacity-20 hover:bg-opacity-30 text-white p-2 rounded-full"
+              onClick={(e) => {
+                e.stopPropagation();
+                setSelectedImage(null);
+              }}
+              className="absolute top-4 right-4 bg-white/20 hover:bg-white/30 backdrop-blur-sm text-white p-3 rounded-full transition-all duration-300 hover:scale-110"
               data-testid="button-close-lightbox"
             >
-              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-              </svg>
+              <X className="w-6 h-6" />
             </button>
-            <div className="absolute bottom-4 left-4 bg-black bg-opacity-50 text-white p-4 rounded-lg">
-              <h3 className="text-xl font-semibold">{selectedImage.title}</h3>
+            
+            {/* Image Info */}
+            <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-8">
+              <div className="text-white">
+                <h3 className="text-2xl font-bold mb-2">{selectedImage.title}</h3>
+                <p className="text-white/80 capitalize">{selectedImage.category} • Premium Installation</p>
+              </div>
             </div>
           </div>
         </div>
