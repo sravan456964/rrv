@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(220, 15%, 20%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(220, 15%, 20%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(220, 15%, 20%);
+  --primary: hsl(220, 89%, 31%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(210, 17%, 98%);
+  --secondary-foreground: hsl(220, 15%, 20%);
+  --muted: hsl(210, 17%, 98%);
+  --muted-foreground: hsl(220, 9%, 46%);
+  --accent: hsl(210, 17%, 98%);
+  --accent-foreground: hsl(220, 89%, 31%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(220, 13%, 91%);
+  --input: hsl(220, 13%, 91%);
+  --ring: hsl(220, 89%, 31%);
+  --chart-1: hsl(220, 89%, 31%);
+  --chart-2: hsl(45, 49%, 54%);
+  --chart-3: hsl(160, 60%, 45%);
+  --chart-4: hsl(30, 80%, 55%);
+  --chart-5: hsl(340, 75%, 55%);
+  --brand-blue: hsl(220, 89%, 31%);
+  --brand-gold: hsl(45, 49%, 54%);
+  --light-gray: hsl(210, 17%, 98%);
+  --font-poppins: 'Poppins', sans-serif;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: hsl(220, 15%, 5%);
+  --foreground: hsl(210, 17%, 98%);
+  --card: hsl(220, 15%, 8%);
+  --card-foreground: hsl(210, 17%, 98%);
+  --popover: hsl(220, 15%, 8%);
+  --popover-foreground: hsl(210, 17%, 98%);
+  --primary: hsl(220, 89%, 45%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(220, 15%, 15%);
+  --secondary-foreground: hsl(210, 17%, 85%);
+  --muted: hsl(220, 15%, 15%);
+  --muted-foreground: hsl(220, 9%, 65%);
+  --accent: hsl(220, 15%, 15%);
+  --accent-foreground: hsl(220, 89%, 45%);
+  --destructive: hsl(0, 62%, 30%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(220, 15%, 20%);
+  --input: hsl(220, 15%, 20%);
+  --ring: hsl(220, 89%, 45%);
+  --brand-blue: hsl(220, 89%, 45%);
+  --brand-gold: hsl(45, 49%, 60%);
+  --light-gray: hsl(220, 15%, 15%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground font-poppins antialiased;
+    scroll-behavior: smooth;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .hero-gradient {
+    background: linear-gradient(135deg, rgba(11, 61, 145, 0.9) 0%, rgba(11, 61, 145, 0.7) 100%);
+  }
+  
+  .gold-gradient {
+    background: linear-gradient(135deg, #C9A646 0%, #E4C875 100%);
+  }
+  
+  .backdrop-blur-nav {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.95);
+  }
+  
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s ease;
+  }
+  
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .hover-zoom {
+    transition: transform 0.3s ease;
+  }
+  
+  .hover-zoom:hover {
+    transform: scale(1.05);
+  }
+}
+
+@layer utilities {
+  .text-brand-blue {
+    color: var(--brand-blue);
+  }
+  
+  .text-brand-gold {
+    color: var(--brand-gold);
+  }
+  
+  .bg-brand-blue {
+    background-color: var(--brand-blue);
+  }
+  
+  .bg-brand-gold {
+    background-color: var(--brand-gold);
+  }
+  
+  .bg-light-gray {
+    background-color: var(--light-gray);
+  }
+  
+  .border-brand-blue {
+    border-color: var(--brand-blue);
+  }
+  
+  .border-brand-gold {
+    border-color: var(--brand-gold);
+  }
+  
+  .font-poppins {
+    font-family: var(--font-poppins);
+  }
+}
