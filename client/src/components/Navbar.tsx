@@ -37,22 +37,22 @@ export function Navbar() {
           : "py-4"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 flex justify-between items-center">
         <Link href="/" data-testid="link-home-logo">
           <div className="flex items-center space-x-3 min-w-0">
             <img 
               src={rrv} 
               alt="RRV Logo" 
-              className="w-12 h-12 object-cover rounded-full shadow-md"
+              className="w-10 h-10 object-cover rounded-lg shadow-md"
             />
-            <div className="text-xl sm:text-2xl font-bold text-brand-dark whitespace-nowrap overflow-hidden">
+            <div className="text-lg sm:text-xl font-bold text-brand-dark whitespace-nowrap">
               RRV <span className="text-brand-orange">Invisible Grills</span>
             </div>
           </div>
         </Link>
 
         {/* Desktop Menu */}
-        <div className="hidden md:flex space-x-8">
+        <div className="hidden md:flex space-x-6 lg:space-x-8">
           {navItems.map((item) => (
             <Link
               key={item.href}
@@ -60,7 +60,7 @@ export function Navbar() {
               data-testid={`link-nav-${item.label.toLowerCase().replace(/\s+/g, '-')}`}
             >
               <span
-                className={`hover:text-brand-orange transition-colors ${
+                className={`text-brand-dark hover:text-brand-orange transition-colors duration-200 font-medium ${
                   location === item.href ? "text-brand-orange font-semibold" : ""
                 }`}
               >
