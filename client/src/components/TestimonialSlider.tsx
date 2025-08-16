@@ -5,24 +5,31 @@ import { Button } from "@/components/ui/button";
 const testimonials = [
   {
     id: 1,
-    name: "Priya Sharma",
-    location: "Mumbai, Maharashtra",
+    name: "Venkata Ramana",
+    location: "Tirupathi, Andhra Pradesh",
     rating: 5,
-    text: "RRV Invisible Grills transformed our balcony completely. We can now enjoy the beautiful city view without compromising on our children's safety. The installation was professional, and the quality is outstanding. Highly recommend!",
+    text: "RRV Invisible Grills provided exceptional service for our 3-story house in Tirupathi. The invisible grills are perfect for our balcony overlooking the temple view. Our children are now safe, and we can enjoy the beautiful scenery without any obstruction. Highly recommended!",
   },
   {
     id: 2,
-    name: "Rajesh Kumar",
-    location: "Pune, Maharashtra",
+    name: "Lakshmi Devi",
+    location: "Chandragiri, Andhra Pradesh",
     rating: 5,
-    text: "Excellent service and premium quality grills. The invisible design is perfect for our modern home. The team was punctual and completed the installation within the promised timeframe. Very satisfied with the results!",
+    text: "Outstanding quality and professional installation! We installed invisible grills for all our windows and balconies. The team from RRV was very knowledgeable and completed the work on time. The grills are truly invisible and blend perfectly with our home's architecture.",
   },
   {
     id: 3,
-    name: "Anita Reddy",
-    location: "Bangalore, Karnataka",
+    name: "Srikanth Reddy",
+    location: "Renigunta, Andhra Pradesh",
     rating: 5,
-    text: "I was initially skeptical about invisible grills, but RRV convinced me with their quality and service. The grills are completely invisible from the outside and provide complete peace of mind. Worth every penny!",
+    text: "Best investment for child safety! We have a 2-year-old and were worried about balcony safety. RRV's invisible grills gave us complete peace of mind. The quality is excellent, and you can't even tell they're there. The view from our apartment remains crystal clear.",
+  },
+  {
+    id: 4,
+    name: "Padmavathi Amma",
+    location: "Tirupathi, Andhra Pradesh",
+    rating: 5,
+    text: "Excellent service from start to finish. The invisible grills for our staircase and balcony are of premium quality. Even after 2 years, they look brand new with minimal maintenance. The team was professional and the pricing was very reasonable for the quality provided.",
   },
 ];
 
@@ -35,7 +42,7 @@ export function TestimonialSlider() {
 
     const interval = setInterval(() => {
       setCurrentIndex((prev) => (prev + 1) % testimonials.length);
-    }, 5000);
+    }, 6000);
 
     return () => clearInterval(interval);
   }, [isAutoPlay]);

@@ -5,25 +5,25 @@ const services = [
   {
     id: "balcony",
     title: "Balcony Invisible Grills",
-    image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300",
+    image: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=300",
     features: ["Complete balcony protection", "Weather resistant coating", "Custom fitting available"],
   },
   {
     id: "window",
     title: "Window Invisible Grills",
-    image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300",
+    image: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=300",
     features: ["Unobstructed natural light", "Enhanced security features", "Multiple design options"],
   },
   {
     id: "staircase",
     title: "Staircase Grills",
-    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300",
+    image: "https://images.unsplash.com/photo-1571079570759-8d8f1c4652c7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=300",
     features: ["Fall prevention system", "Architectural integration", "Child safety compliant"],
   },
   {
     id: "safety-nets",
     title: "Safety Nets",
-    image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300",
+    image: "https://images.unsplash.com/photo-1484154218962-a197022b5858?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=300",
     features: ["Bird & debris protection", "Transparent mesh design", "Easy maintenance system"],
   },
 ];
@@ -38,7 +38,7 @@ export default function Services() {
         <div className="max-w-7xl mx-auto px-6">
           <div ref={headerRef} className="text-center mb-16 fade-in">
             <h1 className="text-4xl font-bold mb-6">Our Premium Services</h1>
-            <p className="text-xl text-gray-600">Comprehensive invisible grill solutions for every space</p>
+            <p className="text-xl text-gray-600">Comprehensive invisible grill solutions for homes and commercial spaces</p>
           </div>
 
           <div ref={servicesRef} className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 fade-in">
