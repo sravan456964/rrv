@@ -3,6 +3,8 @@ import { Link, useLocation } from "wouter";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
+import rrv from "@assets/rrv.jpg";
+
 export function Navbar() {
   const [location] = useLocation();
   const [isScrolled, setIsScrolled] = useState(false);
@@ -39,7 +41,7 @@ export function Navbar() {
         <Link href="/" data-testid="link-home-logo">
           <div className="flex items-center space-x-3">
             <img 
-              src="/attached_assets/rrv_1755316719513.jpg" 
+              src={rrv} 
               alt="RRV Logo" 
               className="w-12 h-12 object-contain"
             />
