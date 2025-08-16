@@ -120,11 +120,11 @@ export function Footer() {
             <ul className="space-y-2 text-blue-100">
               <li className="flex items-center space-x-2">
                 <MapPin className="w-4 h-4" />
-                <span>123 Business District</span>
+                <span>RRV Invisible Grills</span>
               </li>
               <li className="flex items-center space-x-2">
                 <span className="w-4 h-4"></span>
-                <span>Mumbai, Maharashtra 400001</span>
+                <span>Tirupathi, Andhra Pradesh 517501</span>
               </li>
               <li className="flex items-center space-x-2">
                 <Phone className="w-4 h-4" />

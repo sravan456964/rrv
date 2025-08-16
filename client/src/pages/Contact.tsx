@@ -127,7 +127,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <div className="font-semibold">Address</div>
-                      <div className="text-gray-600">123 Business District, Mumbai, Maharashtra 400001</div>
+                      <div className="text-gray-600">RRV Invisible Grills, Tirupathi, Andhra Pradesh, India - 517501</div>
                     </div>
                   </div>
 
@@ -153,13 +153,19 @@ export default function Contact() {
                 </div>
               </div>
 
-              {/* Embedded Map Placeholder */}
-              <div className="bg-gray-200 rounded-2xl h-64 flex items-center justify-center" data-testid="contact-map">
-                <div className="text-center text-gray-600">
-                  <MapPin className="w-12 h-12 mx-auto mb-4 opacity-50" />
-                  <div className="text-sm">Interactive Map</div>
-                  <div className="text-xs opacity-75">Google Maps integration would be implemented here</div>
-                </div>
+              {/* Google Maps Embed */}
+              <div className="rounded-2xl overflow-hidden shadow-lg" data-testid="contact-map">
+                <iframe
+                  src="https://maps.google.com/maps?q=Tirupathi,Andhra+Pradesh,India&output=embed"
+                  width="100%"
+                  height="300"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="RRV Invisible Grills Location - Tirupathi, Andhra Pradesh"
+                  className="w-full h-64"
+                ></iframe>
               </div>
             </div>
           </div>
