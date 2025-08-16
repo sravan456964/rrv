@@ -1,0 +1,83 @@
+Create a modern, luxury-yet-approachable, mobile-responsive website for RRV Invisible Grills, a premium installation company for invisible safety grills for balconies, windows, and open spaces. The site must look cleaner, more elegant, and more high-end than msrinvisiblegrills.com, with a focus on visual storytelling, minimalism, and user trust.
+
+Style & Theme
+
+Color palette: White & light gray background for cleanliness, deep blue #0B3D91 for trust, golden accents #C9A646 for luxury highlights. Use gradients subtly for depth.
+
+Typography: Modern, premium sans-serif like Montserrat or Poppins with varied weights for hierarchy.
+
+Layout: Spacious with generous padding, large visuals, smooth parallax scroll, and subtle fade-in animations.
+
+Effects: Soft hover transitions, animated section reveals, smooth anchor scrolling. Minimal shadows for depth.
+
+Imagery: Use real-life high-resolution project photos—balconies, windows, and open spaces—preferably in daylight with a warm tone for inviting feel.
+
+Pages & Sections
+
+1. Home
+
+Hero Section: Full-width video or image of a balcony with invisible grills + overlay tagline:
+“Safety You See, Beauty You Feel”
+CTA buttons: Get a Free Quote (primary), View Our Work (secondary).
+
+Quick Highlights: Three premium icon boxes: 100% Rust-Free Steel, Child & Pet Safe, Unobstructed View.
+
+Before/After Slider: Interactive comparison between a balcony without and with invisible grills.
+
+Mini About Teaser: 2–3 lines + link to full About page.
+
+2. About Us
+
+Brand Story: Short, engaging narrative about RRV’s mission, passion for safety, and design excellence.
+
+Visual Storytelling: Split layout—team working on installations vs. polished completed projects.
+
+Trust Badges: Years in business, warranty, safety certification logos.
+
+3. Products & Services
+
+Category Cards: Balcony Invisible Grills, Window Invisible Grills, Staircase Grills, Safety Nets.
+
+Each card includes: High-quality image, 3 bullet-point highlights, and Enquire Now CTA.
+
+Animated hover effect that slightly zooms the image and reveals the CTA.
+
+4. Why Choose Us
+
+Comparison Table: RRV Invisible Grills vs. Traditional Grills—focus on aesthetics, safety, durability, and visibility.
+
+Benefits Section: Icon-based highlights like Weatherproof, Easy Maintenance, 15-Year Durability, Professional Installation.
+
+5. Gallery
+
+Filterable Grid: Categories—Balcony / Window / Others.
+
+Lightbox preview with smooth fade transition.
+
+High-res images optimized for mobile.
+
+6. Testimonials
+
+Rotating Slider: Customer names, star ratings, short review text, and optional profile photo.
+
+Subtle auto-play with manual control arrows.
+
+7. Contact Us
+
+Minimal Form: Name, Phone, Email, Message.
+
+Embedded Google Map with RRV location.
+
+Floating WhatsApp Chat Link with pre-filled message: “Hi, I’m interested in RRV Invisible Grills.”
+
+Extra Features
+
+Sticky navbar with smooth scroll and subtle background blur when scrolling.
+
+Floating WhatsApp button on all pages.
+
+Request a Call Back pop-up form accessible from any page.
+
+Lightweight animation library for smooth interactions.
+
+Mobile-first responsive design with touch-friendly elements.
