@@ -8,7 +8,7 @@ export function BeforeAfterSlider() {
   };
 
   return (
-    <section className="py-20 bg-light-gray">
+    <section className="py-16 bg-light-gray">
       <div className="max-w-7xl mx-auto px-6 text-center">
         <div className="fade-in">
           <h2 className="text-4xl font-bold mb-4">See the Difference</h2>
@@ -21,14 +21,14 @@ export function BeforeAfterSlider() {
             <div className="relative w-full h-96">
               {/* Before Image */}
               <img
-                src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&h=700"
+                src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&h=700"
                 alt="Balcony without invisible grills - safety concern"
                 className="absolute inset-0 w-full h-full object-cover"
               />
               
               {/* After Image */}
               <img
-                src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&h=700"
+                src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&h=700"
                 alt="Balcony with invisible grills - safe and beautiful"
                 className="absolute inset-0 w-full h-full object-cover"
                 style={{

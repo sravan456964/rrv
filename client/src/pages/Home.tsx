@@ -16,7 +16,7 @@ export default function Home() {
         <div
           className="absolute inset-0 bg-cover bg-center bg-fixed"
           style={{
-            backgroundImage: "url('https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80')",
+            backgroundImage: "url('https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')",
           }}
         ></div>
         <div className="absolute inset-0 hero-gradient"></div>
@@ -59,7 +59,7 @@ export default function Home() {
       </section>
 
       {/* Quick Highlights */}
-      <section className="py-20 bg-white">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-6">
           <div ref={highlightsRef} className="grid md:grid-cols-3 gap-8 text-center fade-in">
             <div className="p-8 rounded-xl hover:shadow-xl transition-shadow" data-testid="highlight-rust-free">
@@ -93,7 +93,7 @@ export default function Home() {
       <BeforeAfterSlider />
 
       {/* Mini About Teaser */}
-      <section className="py-20 bg-white">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div ref={aboutRef} className="fade-in">
@@ -116,7 +116,7 @@ export default function Home() {
             
             <div className="fade-in">
               <img
-                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=600"
+                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
                 alt="Modern home with invisible grills installation"
                 className="rounded-2xl shadow-lg hover-zoom"
                 loading="lazy"

@@ -5,25 +5,25 @@ const services = [
   {
     id: "balcony",
     title: "Balcony Invisible Grills",
-    image: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=300",
+    image: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
     features: ["Complete balcony protection", "Weather resistant coating", "Custom fitting available"],
   },
   {
     id: "window",
     title: "Window Invisible Grills",
-    image: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=300",
+    image: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
     features: ["Unobstructed natural light", "Enhanced security features", "Multiple design options"],
   },
   {
     id: "staircase",
     title: "Staircase Grills",
-    image: "https://images.unsplash.com/photo-1571079570759-8d8f1c4652c7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=300",
+    image: "https://images.unsplash.com/photo-1571079570759-8d8f1c4652c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
     features: ["Fall prevention system", "Architectural integration", "Child safety compliant"],
   },
   {
     id: "safety-nets",
     title: "Safety Nets",
-    image: "https://images.unsplash.com/photo-1484154218962-a197022b5858?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=300",
+    image: "https://images.unsplash.com/photo-1484154218962-a197022b5858?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
     features: ["Bird & debris protection", "Transparent mesh design", "Easy maintenance system"],
   },
 ];
