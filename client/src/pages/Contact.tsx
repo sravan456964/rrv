@@ -7,9 +7,9 @@ import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 
 export default function Contact() {
-  const headerRef = useScrollAnimation();
-  const formRef = useScrollAnimation();
-  const infoRef = useScrollAnimation();
+  const headerRef = useScrollAnimation('zoom-in');
+  const formRef = useScrollAnimation('slide-in-left');
+  const infoRef = useScrollAnimation('slide-in-right');
   const { toast } = useToast();
 
   const [formData, setFormData] = useState({
@@ -108,7 +108,7 @@ export default function Contact() {
                 
                 <Button
                   type="submit"
-                  className="w-full bg-brand-gold hover:bg-yellow-500 text-white py-4 text-lg font-semibold transform hover:scale-105 transition-all shadow-lg"
+                  className="w-full bg-brand-orange hover:bg-orange-600 text-white py-4 text-lg font-semibold hover-jump transition-all shadow-lg"
                   data-testid="button-send-message"
                 >
                   Send Message
@@ -122,7 +122,7 @@ export default function Contact() {
                 <h3 className="text-2xl font-semibold mb-6">Contact Information</h3>
                 <div className="space-y-4">
                   <div className="flex items-start space-x-4" data-testid="contact-address">
-                    <div className="w-12 h-12 bg-brand-blue rounded-lg flex items-center justify-center flex-shrink-0">
+                    <div className="w-12 h-12 bg-brand-orange rounded-lg flex items-center justify-center flex-shrink-0 hover-jump">
                       <MapPin className="w-6 h-6 text-white" />
                     </div>
                     <div>
@@ -132,7 +132,7 @@ export default function Contact() {
                   </div>
 
                   <div className="flex items-start space-x-4" data-testid="contact-phone">
-                    <div className="w-12 h-12 bg-brand-gold rounded-lg flex items-center justify-center flex-shrink-0">
+                    <div className="w-12 h-12 bg-brand-dark rounded-lg flex items-center justify-center flex-shrink-0 hover-jump">
                       <Phone className="w-6 h-6 text-white" />
                     </div>
                     <div>
@@ -142,7 +142,7 @@ export default function Contact() {
                   </div>
 
                   <div className="flex items-start space-x-4" data-testid="contact-email">
-                    <div className="w-12 h-12 bg-brand-blue rounded-lg flex items-center justify-center flex-shrink-0">
+                    <div className="w-12 h-12 bg-brand-orange rounded-lg flex items-center justify-center flex-shrink-0 hover-jump">
                       <Mail className="w-6 h-6 text-white" />
                     </div>
                     <div>

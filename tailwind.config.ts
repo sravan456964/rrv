@@ -49,9 +49,12 @@ export default {
           "4": "hsl(var(--chart-4))",
           "5": "hsl(var(--chart-5))",
         },
-        "brand-blue": "hsl(var(--brand-blue))",
-        "brand-gold": "hsl(var(--brand-gold))",
+        "brand-orange": "hsl(var(--brand-orange))",
+        "brand-dark": "hsl(var(--brand-dark))",
         "light-gray": "hsl(var(--light-gray))",
+        // Legacy support
+        "brand-blue": "hsl(var(--brand-orange))",
+        "brand-gold": "hsl(var(--brand-orange))",
       },
       borderRadius: {
         lg: "var(--radius)",

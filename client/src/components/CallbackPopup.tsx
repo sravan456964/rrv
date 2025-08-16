@@ -55,7 +55,7 @@ export function CallbackPopup() {
     <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50" data-testid="popup-callback">
       <div className="bg-white rounded-2xl p-8 max-w-md w-full mx-4 transform transition-all">
         <div className="flex justify-between items-center mb-6">
-          <h3 className="text-2xl font-bold text-brand-blue">Request a Call Back</h3>
+          <h3 className="text-2xl font-bold text-brand-dark">Request a Call Back</h3>
           <Button
             variant="ghost"
             size="icon"
@@ -107,7 +107,7 @@ export function CallbackPopup() {
           
           <Button
             type="submit"
-            className="w-full bg-brand-gold hover:bg-yellow-500 text-white py-3 rounded-lg font-semibold transition-all"
+            className="w-full bg-brand-orange hover:bg-orange-600 text-white py-3 rounded-lg font-semibold transition-all hover-jump"
             data-testid="button-submit-callback"
           >
             Request Call Back

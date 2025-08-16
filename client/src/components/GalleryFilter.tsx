@@ -88,7 +88,7 @@ export function GalleryFilter() {
         {filteredItems.map((item) => (
           <div
             key={item.id}
-            className="group relative overflow-hidden rounded-2xl shadow-xl bg-white transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 cursor-pointer"
+            className="group relative overflow-hidden rounded-2xl shadow-xl bg-white transition-all duration-500 hover:shadow-2xl cursor-pointer hover-jump hover-glow"
             onClick={() => setSelectedImage(item)}
             data-testid={`gallery-item-${item.id}`}
           >
@@ -96,7 +96,7 @@ export function GalleryFilter() {
               <img
                 src={item.image}
                 alt={item.alt}
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 hover-flip"
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   target.src = 'https://via.placeholder.com/600x400/f3f4f6/9ca3af?text=Gallery+Image';

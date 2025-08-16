@@ -3,12 +3,19 @@ import { Facebook, Twitter, MapPin, Phone, Mail } from "lucide-react";
 
 export function Footer() {
   return (
-    <footer className="bg-brand-blue text-white py-16">
+    <footer className="bg-brand-dark text-white py-16">
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid md:grid-cols-4 gap-8 mb-12">
           <div>
-            <div className="text-2xl font-bold mb-4">
-              RRV <span className="text-brand-gold">Invisible Grills</span>
+            <div className="flex items-center space-x-3 mb-4">
+              <img 
+                src="/attached_assets/rrv_1755316719513.jpg" 
+                alt="RRV Logo" 
+                className="w-10 h-10 object-contain"
+              />
+              <div className="text-2xl font-bold">
+                RRV <span className="text-brand-orange">Invisible Grills</span>
+              </div>
             </div>
             <p className="text-blue-100 mb-6">
               Premium invisible safety solutions that protect without compromising beauty.
@@ -16,14 +23,14 @@ export function Footer() {
             <div className="flex space-x-4">
               <a
                 href="#"
-                className="w-10 h-10 bg-blue-700 rounded-full flex items-center justify-center hover:bg-brand-gold transition-colors"
+                className="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-brand-orange transition-colors hover-jump"
                 data-testid="link-social-facebook"
               >
                 <Facebook className="w-5 h-5" />
               </a>
               <a
                 href="#"
-                className="w-10 h-10 bg-blue-700 rounded-full flex items-center justify-center hover:bg-brand-gold transition-colors"
+                className="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-brand-orange transition-colors hover-jump"
                 data-testid="link-social-twitter"
               >
                 <Twitter className="w-5 h-5" />
@@ -37,7 +44,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/services"
-                  className="hover:text-brand-gold transition-colors"
+                  className="hover:text-brand-orange transition-colors"
                   data-testid="link-footer-balcony-grills"
                 >
                   Balcony Grills
@@ -46,7 +53,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/services"
-                  className="hover:text-brand-gold transition-colors"
+                  className="hover:text-brand-orange transition-colors"
                   data-testid="link-footer-window-grills"
                 >
                   Window Grills
@@ -55,7 +62,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/services"
-                  className="hover:text-brand-gold transition-colors"
+                  className="hover:text-brand-orange transition-colors"
                   data-testid="link-footer-staircase-grills"
                 >
                   Staircase Grills
@@ -64,7 +71,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/services"
-                  className="hover:text-brand-gold transition-colors"
+                  className="hover:text-brand-orange transition-colors"
                   data-testid="link-footer-safety-nets"
                 >
                   Safety Nets
@@ -79,7 +86,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/about"
-                  className="hover:text-brand-gold transition-colors"
+                  className="hover:text-brand-orange transition-colors"
                   data-testid="link-footer-about"
                 >
                   About Us
@@ -88,7 +95,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/gallery"
-                  className="hover:text-brand-gold transition-colors"
+                  className="hover:text-brand-orange transition-colors"
                   data-testid="link-footer-gallery"
                 >
                   Gallery
@@ -97,7 +104,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/testimonials"
-                  className="hover:text-brand-gold transition-colors"
+                  className="hover:text-brand-orange transition-colors"
                   data-testid="link-footer-testimonials"
                 >
                   Testimonials
@@ -106,7 +113,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/contact"
-                  className="hover:text-brand-gold transition-colors"
+                  className="hover:text-brand-orange transition-colors"
                   data-testid="link-footer-contact"
                 >
                   Contact

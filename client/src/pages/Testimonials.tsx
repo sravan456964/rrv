@@ -2,7 +2,7 @@ import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import { TestimonialSlider } from "@/components/TestimonialSlider";
 
 export default function Testimonials() {
-  const headerRef = useScrollAnimation();
+  const headerRef = useScrollAnimation('zoom-in');
 
   return (
     <div className="pt-16">

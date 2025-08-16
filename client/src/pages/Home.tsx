@@ -5,9 +5,9 @@ import { CheckCircle, Shield, Eye, ArrowRight, ChevronDown } from "lucide-react"
 import { Button } from "@/components/ui/button";
 
 export default function Home() {
-  const heroRef = useScrollAnimation();
-  const highlightsRef = useScrollAnimation();
-  const aboutRef = useScrollAnimation();
+  const heroRef = useScrollAnimation('zoom-in');
+  const highlightsRef = useScrollAnimation('slide-in-left');
+  const aboutRef = useScrollAnimation('slide-in-right');
 
   return (
     <div className="pt-16">
@@ -24,7 +24,7 @@ export default function Home() {
         <div ref={heroRef} className="relative z-10 text-center text-white px-6 max-w-4xl mx-auto fade-in">
           <h1 className="text-5xl md:text-7xl font-bold mb-6">
             Safety You See,<br />
-            <span className="text-brand-gold">Beauty You Feel</span>
+            <span className="text-brand-orange">Beauty You Feel</span>
           </h1>
           <p className="text-xl md:text-2xl mb-8 font-light">
             Premium invisible grills that protect without compromising your view
@@ -34,7 +34,7 @@ export default function Home() {
             <Link href="/contact">
               <Button
                 size="lg"
-                className="bg-brand-gold hover:bg-yellow-500 text-white px-8 py-4 text-lg font-semibold transform hover:scale-105 transition-all shadow-lg"
+                className="bg-brand-orange hover:bg-orange-600 text-white px-8 py-4 text-lg font-semibold hover-jump transition-all shadow-lg"
                 data-testid="button-get-quote"
               >
                 Get a Free Quote
@@ -44,7 +44,7 @@ export default function Home() {
               <Button
                 variant="outline"
                 size="lg"
-                className="border-2 border-white hover:bg-white hover:text-brand-blue text-white px-8 py-4 text-lg font-semibold"
+                className="border-2 border-white hover:bg-white hover:text-brand-orange text-white px-8 py-4 text-lg font-semibold hover-glow"
                 data-testid="button-view-work"
               >
                 View Our Work
@@ -62,24 +62,24 @@ export default function Home() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-6">
           <div ref={highlightsRef} className="grid md:grid-cols-3 gap-8 text-center fade-in">
-            <div className="p-8 rounded-xl hover:shadow-xl transition-shadow" data-testid="highlight-rust-free">
-              <div className="w-16 h-16 bg-brand-blue rounded-full flex items-center justify-center mx-auto mb-6">
+            <div className="p-8 rounded-xl hover:shadow-xl transition-shadow hover-jump" data-testid="highlight-rust-free">
+              <div className="w-16 h-16 bg-brand-orange rounded-full flex items-center justify-center mx-auto mb-6 float">
                 <CheckCircle className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-xl font-semibold mb-3">100% Rust-Free Steel</h3>
               <p className="text-gray-600">Marine grade stainless steel ensures lifetime durability</p>
             </div>
 
-            <div className="p-8 rounded-xl hover:shadow-xl transition-shadow" data-testid="highlight-child-safe">
-              <div className="w-16 h-16 bg-brand-gold rounded-full flex items-center justify-center mx-auto mb-6">
+            <div className="p-8 rounded-xl hover:shadow-xl transition-shadow hover-jump" data-testid="highlight-child-safe">
+              <div className="w-16 h-16 bg-brand-dark rounded-full flex items-center justify-center mx-auto mb-6 float">
                 <Shield className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-xl font-semibold mb-3">Child & Pet Safe</h3>
               <p className="text-gray-600">Comprehensive protection for your loved ones</p>
             </div>
 
-            <div className="p-8 rounded-xl hover:shadow-xl transition-shadow" data-testid="highlight-unobstructed-view">
-              <div className="w-16 h-16 bg-brand-blue rounded-full flex items-center justify-center mx-auto mb-6">
+            <div className="p-8 rounded-xl hover:shadow-xl transition-shadow hover-jump" data-testid="highlight-unobstructed-view">
+              <div className="w-16 h-16 bg-brand-orange rounded-full flex items-center justify-center mx-auto mb-6 float">
                 <Eye className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-xl font-semibold mb-3">Unobstructed View</h3>
@@ -105,7 +105,7 @@ export default function Home() {
               <Link href="/about">
                 <Button
                   variant="link"
-                  className="text-brand-gold font-semibold hover:text-brand-blue p-0 h-auto"
+                  className="text-brand-orange font-semibold hover:text-brand-dark p-0 h-auto hover-glow"
                   data-testid="link-learn-more-about"
                 >
                   Learn More About Us
@@ -118,7 +118,7 @@ export default function Home() {
               <img
                 src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
                 alt="Modern home with invisible grills installation"
-                className="rounded-2xl shadow-lg hover-zoom"
+                className="rounded-2xl shadow-lg hover-tilt"
                 loading="lazy"
               />
             </div>

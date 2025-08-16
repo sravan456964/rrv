@@ -1,6 +1,8 @@
 import { useEffect, useRef } from "react";
 
-export function useScrollAnimation() {
+type AnimationType = 'fade-in' | 'slide-in-left' | 'slide-in-right' | 'zoom-in' | 'bounce-in';
+
+export function useScrollAnimation(animationType: AnimationType = 'fade-in') {
   const elementRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -9,6 +11,10 @@ export function useScrollAnimation() {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add("visible");
+            // Add bounce effect for certain animations
+            if (animationType === 'bounce-in') {
+              entry.target.classList.add("bounce-in");
+            }
           }
         });
       },
@@ -19,6 +25,8 @@ export function useScrollAnimation() {
     );
 
     if (elementRef.current) {
+      // Add the animation class
+      elementRef.current.classList.add(animationType);
       observer.observe(elementRef.current);
     }
 
@@ -27,7 +35,7 @@ export function useScrollAnimation() {
         observer.unobserve(elementRef.current);
       }
     };
-  }, []);
+  }, [animationType]);
 
   return elementRef;
 }

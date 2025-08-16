@@ -29,8 +29,8 @@ const services = [
 ];
 
 export default function Services() {
-  const headerRef = useScrollAnimation();
-  const servicesRef = useScrollAnimation();
+  const headerRef = useScrollAnimation('zoom-in');
+  const servicesRef = useScrollAnimation('bounce-in');
 
   return (
     <div className="pt-16">
@@ -45,7 +45,7 @@ export default function Services() {
             {services.map((service, index) => (
               <div
                 key={service.id}
-                className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all hover-zoom group"
+                className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all hover-jump hover-glow group"
                 data-testid={`service-card-${service.id}`}
               >
                 <img
@@ -62,7 +62,7 @@ export default function Services() {
                     ))}
                   </ul>
                   <Button
-                    className="w-full bg-brand-gold hover:bg-yellow-500 text-white opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all"
+                    className="w-full bg-brand-orange hover:bg-orange-600 text-white opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all hover-jump"
                     data-testid={`button-enquire-${service.id}`}
                   >
                     Enquire Now

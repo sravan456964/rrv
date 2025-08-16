@@ -55,7 +55,7 @@ export function BeforeAfterSlider() {
                 style={{ left: `${sliderPosition}%` }}
               >
                 <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-6 h-6 bg-white rounded-full shadow-lg flex items-center justify-center">
-                  <div className="w-2 h-2 bg-brand-blue rounded-full"></div>
+                  <div className="w-2 h-2 bg-brand-orange rounded-full"></div>
                 </div>
               </div>
             </div>

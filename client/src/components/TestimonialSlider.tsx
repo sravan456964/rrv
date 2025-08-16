@@ -77,12 +77,12 @@ export function TestimonialSlider() {
       <div className="relative" data-testid="testimonial-slider">
         {/* Main Testimonial Card */}
         <div className="bg-white rounded-3xl shadow-2xl overflow-hidden">
-          <div className="bg-gradient-to-br from-brand-blue to-blue-700 p-2">
+          <div className="bg-gradient-to-br from-brand-orange to-red-700 p-2">
             <div className="bg-white rounded-2xl p-8 md:p-12">
               {/* Quote Icon */}
               <div className="flex justify-center mb-8">
                 <div className="bg-brand-gold/10 p-4 rounded-full">
-                  <Quote className="w-8 h-8 text-brand-gold" />
+                  <Quote className="w-8 h-8 text-brand-orange" />
                 </div>
               </div>
               
@@ -112,13 +112,13 @@ export function TestimonialSlider() {
                   />
                 </div>
                 <div className="text-center">
-                  <div className="font-bold text-xl text-brand-blue" data-testid={`text-testimonial-name-${currentIndex}`}>
+                  <div className="font-bold text-xl text-brand-dark" data-testid={`text-testimonial-name-${currentIndex}`}>
                     {currentTestimonial.name}
                   </div>
                   <div className="text-gray-600 text-sm mb-1" data-testid={`text-testimonial-location-${currentIndex}`}>
                     {currentTestimonial.location}
                   </div>
-                  <div className="text-brand-gold text-sm font-semibold">
+                  <div className="text-brand-orange text-sm font-semibold">
                     {currentTestimonial.service}
                   </div>
                 </div>
@@ -135,7 +135,7 @@ export function TestimonialSlider() {
           onClick={goToPrevious}
           data-testid="button-testimonial-previous"
         >
-          <ChevronLeft className="w-6 h-6 text-brand-blue" />
+          <ChevronLeft className="w-6 h-6 text-brand-orange" />
         </Button>
         
         <Button
@@ -145,7 +145,7 @@ export function TestimonialSlider() {
           onClick={goToNext}
           data-testid="button-testimonial-next"
         >
-          <ChevronRight className="w-6 h-6 text-brand-blue" />
+          <ChevronRight className="w-6 h-6 text-brand-orange" />
         </Button>
       </div>
 
@@ -162,8 +162,8 @@ export function TestimonialSlider() {
           >
             <div className={`w-4 h-4 rounded-full border-2 transition-all duration-300 ${
               currentIndex === index 
-                ? "bg-brand-blue border-brand-blue shadow-lg" 
-                : "bg-white border-gray-300 hover:border-brand-blue group-hover:bg-brand-blue/10"
+                ? "bg-brand-orange border-brand-orange shadow-lg" 
+                : "bg-white border-gray-300 hover:border-brand-orange group-hover:bg-brand-orange/10"
             }`} />
             
             {/* Tooltip */}
@@ -177,7 +177,7 @@ export function TestimonialSlider() {
       {/* Progress Bar */}
       <div className="mt-8 bg-gray-200 rounded-full h-1 overflow-hidden">
         <div 
-          className="h-full bg-gradient-to-r from-brand-blue to-brand-gold transition-all duration-1000 ease-linear"
+          className="h-full bg-gradient-to-r from-brand-orange to-brand-dark transition-all duration-1000 ease-linear"
           style={{ width: `${((currentIndex + 1) / testimonials.length) * 100}%` }}
         />
       </div>

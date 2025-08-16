@@ -37,8 +37,15 @@ export function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
         <Link href="/" data-testid="link-home-logo">
-          <div className="text-2xl font-bold text-brand-blue">
-            RRV <span className="text-brand-gold">Invisible Grills</span>
+          <div className="flex items-center space-x-3">
+            <img 
+              src="/attached_assets/rrv_1755316719513.jpg" 
+              alt="RRV Logo" 
+              className="w-12 h-12 object-contain"
+            />
+            <div className="text-2xl font-bold text-brand-dark">
+              RRV <span className="text-brand-orange">Invisible Grills</span>
+            </div>
           </div>
         </Link>
 
@@ -51,8 +58,8 @@ export function Navbar() {
               data-testid={`link-nav-${item.label.toLowerCase().replace(/\s+/g, '-')}`}
             >
               <span
-                className={`hover:text-brand-gold transition-colors ${
-                  location === item.href ? "text-brand-gold font-semibold" : ""
+                className={`hover:text-brand-orange transition-colors ${
+                  location === item.href ? "text-brand-orange font-semibold" : ""
                 }`}
               >
                 {item.label}
@@ -70,9 +77,9 @@ export function Navbar() {
           data-testid="button-mobile-menu"
         >
           {isMobileMenuOpen ? (
-            <X className="w-6 h-6 text-brand-blue" />
+            <X className="w-6 h-6 text-brand-dark" />
           ) : (
-            <Menu className="w-6 h-6 text-brand-blue" />
+            <Menu className="w-6 h-6 text-brand-dark" />
           )}
         </Button>
 
@@ -88,8 +95,8 @@ export function Navbar() {
                   data-testid={`link-mobile-${item.label.toLowerCase().replace(/\s+/g, '-')}`}
                 >
                   <div
-                    className={`block py-2 hover:text-brand-gold transition-colors ${
-                      location === item.href ? "text-brand-gold font-semibold" : ""
+                    className={`block py-2 hover:text-brand-orange transition-colors ${
+                      location === item.href ? "text-brand-orange font-semibold" : ""
                     }`}
                   >
                     {item.label}

@@ -1,9 +1,9 @@
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 
 export default function About() {
-  const headerRef = useScrollAnimation();
-  const storyRef = useScrollAnimation();
-  const statsRef = useScrollAnimation();
+  const headerRef = useScrollAnimation('zoom-in');
+  const storyRef = useScrollAnimation('slide-in-left');
+  const statsRef = useScrollAnimation('bounce-in');
 
   return (
     <div className="pt-16">
@@ -43,19 +43,19 @@ export default function About() {
           {/* Trust Badges */}
           <div ref={statsRef} className="grid md:grid-cols-4 gap-8 text-center fade-in">
             <div className="p-6" data-testid="stat-experience">
-              <div className="text-3xl font-bold text-brand-blue mb-2">10+</div>
+              <div className="text-3xl font-bold text-brand-orange mb-2">10+</div>
               <div className="text-gray-600">Years Experience</div>
             </div>
             <div className="p-6" data-testid="stat-warranty">
-              <div className="text-3xl font-bold text-brand-blue mb-2">15</div>
+              <div className="text-3xl font-bold text-brand-orange mb-2">15</div>
               <div className="text-gray-600">Year Warranty</div>
             </div>
             <div className="p-6" data-testid="stat-customers">
-              <div className="text-3xl font-bold text-brand-blue mb-2">500+</div>
+              <div className="text-3xl font-bold text-brand-orange mb-2">500+</div>
               <div className="text-gray-600">Happy Customers</div>
             </div>
             <div className="p-6" data-testid="stat-satisfaction">
-              <div className="text-3xl font-bold text-brand-blue mb-2">100%</div>
+              <div className="text-3xl font-bold text-brand-orange mb-2">100%</div>
               <div className="text-gray-600">Satisfaction Rate</div>
             </div>
           </div>

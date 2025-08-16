@@ -2,7 +2,7 @@ import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import { GalleryFilter } from "@/components/GalleryFilter";
 
 export default function Gallery() {
-  const headerRef = useScrollAnimation();
+  const headerRef = useScrollAnimation('zoom-in');
 
   return (
     <div className="pt-16">

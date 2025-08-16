@@ -2,9 +2,9 @@ import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import { Cloud, Settings, Clock, Building } from "lucide-react";
 
 export default function WhyChoose() {
-  const headerRef = useScrollAnimation();
-  const comparisonRef = useScrollAnimation();
-  const benefitsRef = useScrollAnimation();
+  const headerRef = useScrollAnimation('zoom-in');
+  const comparisonRef = useScrollAnimation('slide-in-left');
+  const benefitsRef = useScrollAnimation('bounce-in');
 
   return (
     <div className="pt-16">
@@ -19,7 +19,7 @@ export default function WhyChoose() {
           <div ref={comparisonRef} className="bg-white rounded-2xl shadow-xl overflow-hidden mb-16 fade-in">
             <div className="overflow-x-auto">
               <table className="w-full" data-testid="comparison-table">
-                <thead className="bg-brand-blue text-white">
+                <thead className="bg-brand-orange text-white">
                   <tr>
                     <th className="py-6 px-6 text-left">Features</th>
                     <th className="py-6 px-6 text-center">RRV Invisible Grills</th>
@@ -70,32 +70,32 @@ export default function WhyChoose() {
 
           {/* Benefits Section */}
           <div ref={benefitsRef} className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 fade-in">
-            <div className="text-center p-6" data-testid="benefit-weatherproof">
-              <div className="w-16 h-16 bg-brand-blue rounded-full flex items-center justify-center mx-auto mb-4">
+            <div className="text-center p-6 hover-jump" data-testid="benefit-weatherproof">
+              <div className="w-16 h-16 bg-brand-orange rounded-full flex items-center justify-center mx-auto mb-4 float">
                 <Cloud className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-lg font-semibold mb-2">Weatherproof</h3>
               <p className="text-gray-600">All-weather resistance with specialized coating</p>
             </div>
 
-            <div className="text-center p-6" data-testid="benefit-maintenance">
-              <div className="w-16 h-16 bg-brand-gold rounded-full flex items-center justify-center mx-auto mb-4">
+            <div className="text-center p-6 hover-jump" data-testid="benefit-maintenance">
+              <div className="w-16 h-16 bg-brand-dark rounded-full flex items-center justify-center mx-auto mb-4 float">
                 <Settings className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-lg font-semibold mb-2">Easy Maintenance</h3>
               <p className="text-gray-600">Self-cleaning surface with minimal upkeep</p>
             </div>
 
-            <div className="text-center p-6" data-testid="benefit-durability">
-              <div className="w-16 h-16 bg-brand-blue rounded-full flex items-center justify-center mx-auto mb-4">
+            <div className="text-center p-6 hover-jump" data-testid="benefit-durability">
+              <div className="w-16 h-16 bg-brand-orange rounded-full flex items-center justify-center mx-auto mb-4 float">
                 <Clock className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-lg font-semibold mb-2">15-Year Durability</h3>
               <p className="text-gray-600">Long-lasting protection with comprehensive warranty</p>
             </div>
 
-            <div className="text-center p-6" data-testid="benefit-installation">
-              <div className="w-16 h-16 bg-brand-gold rounded-full flex items-center justify-center mx-auto mb-4">
+            <div className="text-center p-6 hover-jump" data-testid="benefit-installation">
+              <div className="w-16 h-16 bg-brand-dark rounded-full flex items-center justify-center mx-auto mb-4 float">
                 <Building className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-lg font-semibold mb-2">Professional Installation</h3>
