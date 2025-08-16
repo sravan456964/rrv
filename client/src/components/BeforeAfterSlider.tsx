@@ -60,16 +60,7 @@ export function BeforeAfterSlider() {
               </div>
             </div>
 
-            {/* Slider Input */}
-            <input
-              type="range"
-              min="0"
-              max="100"
-              value={sliderPosition}
-              onChange={handleSliderChange}
-              className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
-              data-testid="slider-before-after"
-            />
+            
           </div>
         </div>
       </div>
